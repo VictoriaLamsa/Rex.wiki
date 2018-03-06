@@ -1,10 +1,10 @@
-Welcome to the Rex wiki!
+
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <!-- -->
-  <title>Rex</title>
+  <title>Rex Center</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
@@ -262,7 +262,7 @@ Welcome to the Rex wiki!
     </div>
 <div id="front">
     <div class="col-sm-4">
-      <img src="images/kenji1.jpg">
+      <img src="images/labpup2s.jpg">
     </div>
   </div>
 </div>
@@ -301,20 +301,20 @@ Welcome to the Rex wiki!
 				 
 	             <div class="col-lg-4">
 	               <img src="images/puppysurf1.jpg" style="img-circle">
-	               <h2>Obese</h2>
+	               <h2>Overweight</h2>
 	               <p>Swimming can provide safe, joint-friendly exercise for overweight pups while speeding up the metabolism. Exercise and diet are the key toward a weight-loss and a healthy, happy pup.</p>
 	              
 	             </div><!-- /.col-lg-4 -->
 				 
 	             <div class="col-lg-4">
-	               <img src="images/puppysurf1.jpg" style="img-circle">
+	               <img src="images/waltsu3.jpg" style="img-circle">
 	               <h2>Open swims</h2>
 	               <p>Our Open swims are independent swims with no swim coach in the pool with the pup. Your pup has to be a confident and skillful swimmer with a way to stay engaged with you and the pool (toys / treats / pure joy to swim). Your pup has to attend a New Client Initial Swim and be approved by our swim coaches before he can book an open swim.</p>
 	              
 	             </div><!-- /.col-lg-4 -->
 				 
 	             <div class="col-lg-4">
-	               <img src="images/puppysurf1.jpg" style="img-circle">
+	               <img src="images/hudsonlucy5.jpg" style="img-circle">
 	               <h2>Multiple dog swims</h2>
 	               <p>Dogs from same household or the ones that know each other and get along well, might be able to swim together after completing New Cient Initial Swims. Sometimes one of the pups might need some extra work on his/her swim skills which can be combined to two dog assisted (coached) swim. Please talk to our swim coaches to see if your dogs are a good fit for this.</p>
 	              
@@ -573,6 +573,5 @@ $(document).ready(function(){
 
 </body>
 </html>
-
 
 
