@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,7 +31,7 @@
       margin-bottom: 30px;
   }  
   .jumbotron {
-	  height:100px;
+	  height:120px;
       background-color: #FF6A07;
       color: #fff;
       padding: 100px 25px;
@@ -47,9 +45,16 @@
   
   #front {
 	  padding:0;
-	  margin:0;
+	  margin:25px 0 0 0;
 	 
 
+  }
+  
+  
+  #mbocalendar{
+	  margin:-40px 0 0 0;
+	  padding:0;
+	  
   }
   
   .container-fluid {
@@ -234,8 +239,7 @@
         <li><a href="#services">SERVICES</a></li>
 		  
         <li><a href="#newclients">NEW CLIENTS</a></li>
-        <li><a href="#about">ABOUT</a></li>
-        <li><a href="#portfolio">TESTIMONIALS</a></li>
+        <li><a href="#book">BOOK A SWIM</a></li>
         <li><a href="#pricing">PRICING</a></li>
         <li><a href="#contact">CONTACT</a></li>
       </ul>
@@ -256,7 +260,7 @@
   <div class="row">
     <div class="col-sm-8">
       <h2>Welcome to the Rex Center!</h2><br>
-      <h4>We offer canine aquatic and physical rehabilitation services. </br></br>Dogs of all ages and physical conditions benefit from exercise and bodywork in our warm water pool. Warm water swimming is low-impact, restorative, and gentle-yet-conditioning. It is a wonderful way to help your pup to recover after injuries or provide a relief and soothing for seniors. We provide a happy and safe environment for the first timers. Our swim coaches will guide and support them to become confident and strong swimmers while having a great time!</br></br> All swims are private sessions and by appointment only. If your dog has a specific medical condition we recommend that you consult with your veterinarian before booking the swim.</h4>
+      <h4>We offer canine aquatic and physical rehabilitation services. </br></br>Dogs of all ages and physical conditions benefit from exercise and bodywork in our warm water pool. Warm water swimming is low-impact, restorative, and gentle-yet-conditioning. It is a wonderful way to help your pup to recover after injuries or provide a relief and soothing for seniors. We also provide a happy and safe environment for the first timer swimmers. Our swim coaches will guide and support them to become confident and strong swimmers while having a great time!</br></br>If your dog has a specific medical condition we recommend that you consult with your veterinarian before booking the swim.</h4>
      
       
     </div>
@@ -271,14 +275,14 @@
 	  
 	  
 	  <div id="services" class="container-fluid text-center bg-grey">
-	    <h2>SERVICES</h2>
-	    <h4>What we offer</h4>
+	    
+	    <h2>What we offer</h2>
 	    <br>
 				
 	    <div class="row slideanim">
 			
 	             <div class="col-lg-4">
-               <img src="images/kenji2.jpg" style="img-circle">
+               <img src="images/baci1.jpg" style="img-circle">
 	             
 	               <h2>Rehab</h2>
 	               <p>Swimming can help to strengthen and tone muscles. Swimming is a low-impact, non-weightbearing exercise that can be greatly benefitial for arthritis and dysplasia or to aid after neurological and orthophedical procedures. Your pup will receive bodywork in the warm pool which can help to speed up the recovery.</p>
@@ -286,35 +290,35 @@
 	             </div><!-- /.col-lg-4 -->
 				 
 	             <div class="col-lg-4">
-	               <img src="images/kenji2.jpg" style="img-circle">
+	               <img src="images/kenji5.jpg" style="img-circle">
 	               <h2>Seniors</h2>
 	               <p>Swimming can improve cardiovascular health while toning and strengthening the muscles. It promotes full range-of-motion and blood circulation. Your pup will receive bodywork, floating and streching in the pool. All this can help with stiffness, joint pain, appetite, and a good night sleep.</p>
 	              
 	             </div><!-- /.col-lg-4 -->
 				 
 	             <div class="col-lg-4">
-	               <img src="images/puppysurf1.jpg" style="img-circle">
+	               <img src="images/puppysurf2.jpg" style="img-circle">
 	               <h2>Learn to swim</h2>
 	               <p>Our warm water pool and skilled swim coaches can help your pup to learn to swim and be comfortable and confident in the water. Some pups are natural swimmers while others might need help. Our pool is full of toys and treats and our joyful coaches have lot's of exprience in working with all ages and breeds.</p>
 	              
 	             </div><!-- /.col-lg-4 -->
 				 
 	             <div class="col-lg-4">
-	               <img src="images/puppysurf1.jpg" style="img-circle">
-	               <h2>Overweight</h2>
+	               <img src="images/hooli2.jpg" style="img-circle">
+	               <h2>Overweight pups</h2>
 	               <p>Swimming can provide safe, joint-friendly exercise for overweight pups while speeding up the metabolism. Exercise and diet are the key toward a weight-loss and a healthy, happy pup.</p>
 	              
 	             </div><!-- /.col-lg-4 -->
 				 
 	             <div class="col-lg-4">
-	               <img src="images/waltsu3.jpg" style="img-circle">
+	               <img src="images/pw1.jpg" style="img-circle">
 	               <h2>Open swims</h2>
 	               <p>Our Open swims are independent swims with no swim coach in the pool with the pup. Your pup has to be a confident and skillful swimmer with a way to stay engaged with you and the pool (toys / treats / pure joy to swim). Your pup has to attend a New Client Initial Swim and be approved by our swim coaches before he can book an open swim.</p>
 	              
 	             </div><!-- /.col-lg-4 -->
 				 
 	             <div class="col-lg-4">
-	               <img src="images/hudsonlucy5.jpg" style="img-circle">
+	               <img src="images/hudsonlucy6.jpg" style="img-circle">
 	               <h2>Multiple dog swims</h2>
 	               <p>Dogs from same household or the ones that know each other and get along well, might be able to swim together after completing New Cient Initial Swims. Sometimes one of the pups might need some extra work on his/her swim skills which can be combined to two dog assisted (coached) swim. Please talk to our swim coaches to see if your dogs are a good fit for this.</p>
 	              
@@ -331,151 +335,114 @@
 	  
     <div class="col-sm-8">
       <h2>New Clients</h2><br>
+	  <h4>Our "New Client Initial Swim" is a 45min private session with your own swim coach guiding and supporting your pup all the time. After checking in we will proceed to our warm indoor pool area where swim coach will gently intoroduce your pup to the pool. Depending on the individual needs of your pup, the swim coach will focus on physical theraphy, bodywork, swimming techinque, confidence, exercise, relaxation and toy or treat play. We have plenty of toys, treats and towels at the pool but you are also welcomed to bring your pups favorites.
+	  </br></br>  Please book a "New Client Initial Swim" session thorugh our secured MBO booking software or contact us directly. All our swims have a 24h cancellation policy. If you don't receive an email confirmation after booking your swim, please contact us as you might not have a swim booked!</h4>
 	  
+  </div>
+  
+	  <div id="newclientimage">
+	      <div class="col-sm-4">
+	  <img src="images/sharik1.jpg">
+  </div>
+</div>
+
+
   </div>
  </div>
 </div>
 
-	  <div id="about" class="container-fluid">
+	  <div id="book" class="container-fluid bg-grey">
 	    <div class="row">
 	      <div class="col-sm-4">
   
 	      </div>
 	      <div class="col-sm-8">
-	        <h2>ABOUT US</h2><br>
-	  
-	  
-      <h4><strong>MISSION:</strong> Our mission lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</h4><br>
-      <p><strong>VISION:</strong> Our vision Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+	        <h2>BOOK A SWIM</h2><br>
+	<div id="mbocalendar">  
+	  <script>
+	    healcode_widget_id = "9b10815792b";
+	    healcode_widget_name = "appointments";
+	    healcode_widget_type = "mb";
+	    document.write(unescape("%3Cscript src='https://widgets.healcode.com/javascripts/hc_widget.js' type='text/javascript'%3E%3C/script%3E"));
+	    // Healcode Appointment Widget for The Rex Center : Appointments
+	  </script>
+	  <noscript>Please enable Javascript in order to get <a href="https://manager.healcode.com" target="_blank">HealCode</a> functionality</noscript>
+	  <br/>
+  </div>
     </div>
   </div>
 </div>
 
 
-<!-- Container (Portfolio Section) -->
-<div id="portfolio" class="container-fluid text-center">
-  <h2>Portfolio</h2><br>
-  <h4>What we have created</h4>
-  <div class="row text-center slideanim">
-    <div class="col-sm-4">
-      <div class="thumbnail">
-        <img src="paris.jpg" alt="Paris" width="400" height="300">
-        <p><strong>Paris</strong></p>
-        <p>Yes, we built Paris</p>
-      </div>
-    </div>
-    <div class="col-sm-4">
-      <div class="thumbnail">
-        <img src="newyork.jpg" alt="New York" width="400" height="300">
-        <p><strong>New York</strong></p>
-        <p>We built New York</p>
-      </div>
-    </div>
-    <div class="col-sm-4">
-      <div class="thumbnail">
-        <img src="sanfran.jpg" alt="San Francisco" width="400" height="300">
-        <p><strong>San Francisco</strong></p>
-        <p>Yes, San Fran is ours</p>
-      </div>
-    </div>
-  </div><br>
-  
-  <h2>What our customers say</h2>
-  <div id="myCarousel" class="carousel slide text-center" data-ride="carousel">
-    <!-- Indicators -->
-    <ol class="carousel-indicators">
-      <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
-      <li data-target="#myCarousel" data-slide-to="1"></li>
-      <li data-target="#myCarousel" data-slide-to="2"></li>
-    </ol>
 
-    <!-- Wrapper for slides -->
-    <div class="carousel-inner" role="listbox">
-      <div class="item active">
-        <h4>"This company is the best. I am so happy with the result!"<br><span>Michael Roe, Vice President, Comment Box</span></h4>
-      </div>
-      <div class="item">
-        <h4>"One word... WOW!!"<br><span>John Doe, Salesman, Rep Inc</span></h4>
-      </div>
-      <div class="item">
-        <h4>"Could I... BE any more happy with this company?"<br><span>Chandler Bing, Actor, FriendsAlot</span></h4>
-      </div>
-    </div>
 
-    <!-- Left and right controls -->
-    <a class="left carousel-control" href="#myCarousel" role="button" data-slide="prev">
-      <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-      <span class="sr-only">Previous</span>
-    </a>
-    <a class="right carousel-control" href="#myCarousel" role="button" data-slide="next">
-      <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-      <span class="sr-only">Next</span>
-    </a>
-  </div>
-</div>
+
 
 <!-- Container (Pricing Section) -->
-<div id="pricing" class="container-fluid bg-grey">
+<div id="pricing" class="container-fluid">
   <div class="text-center">
     <h2>Pricing</h2>
-    <h4>Choose a payment plan that works for you</h4>
+    <h4>Our swims have 24 hour cancellation policy</h4>
   </div>
   <div class="row slideanim">
     <div class="col-sm-4 col-xs-12">
       <div class="panel panel-default text-center">
         <div class="panel-heading">
-          <h1>Basic</h1>
+          <h1>New Client Initial Swim</h1>
         </div>
         <div class="panel-body">
-          <p><strong>20</strong> Lorem</p>
-          <p><strong>15</strong> Ipsum</p>
-          <p><strong>5</strong> Dolor</p>
-          <p><strong>2</strong> Sit</p>
-          <p><strong>Endless</strong> Amet</p>
+          <p><strong>45min</strong> </p>
+          <p><strong>Private session</strong></p>
+          <p><strong>Swim coach</strong></p>
+          <p><strong>Everything included</strong></p>
+		  
         </div>
         <div class="panel-footer">
-          <h3>$19</h3>
-          <h4>per month</h4>
-          <button class="btn btn-lg">Sign Up</button>
+          <h3>$65</h3>
+          <h4>If you have 2 under 20lbs dogs you can bring them both to a same session for $85</h4>
         </div>
       </div>      
     </div>     
     <div class="col-sm-4 col-xs-12">
       <div class="panel panel-default text-center">
         <div class="panel-heading">
-          <h1>Pro</h1>
+          <h1>Coached / Assisted Swim</h1>
         </div>
         <div class="panel-body">
-          <p><strong>50</strong> Lorem</p>
-          <p><strong>25</strong> Ipsum</p>
-          <p><strong>10</strong> Dolor</p>
-          <p><strong>5</strong> Sit</p>
-          <p><strong>Endless</strong> Amet</p>
+          <p><strong>25min or 50min</strong></p>
+          <p><strong>Private session</strong></p>
+          <p><strong>Swim coach</strong></p>
+          <p><strong>Everything included</strong></p>
+		  
+          
+          <p></p>
+          <p>Please see MBO for 2 dog pricing or contact us directly.</p>
         </div>
         <div class="panel-footer">
-          <h3>$29</h3>
-          <h4>per month</h4>
-          <button class="btn btn-lg">Sign Up</button>
+          <h3>$55 / $111</h3>
+          <h3>package price $47 / $100</h3>
+		  
+          <h4></h4>
         </div>
       </div>      
     </div>       
     <div class="col-sm-4 col-xs-12">
       <div class="panel panel-default text-center">
         <div class="panel-heading">
-          <h1>Premium</h1>
+          <h1>Open Swim</h1>
         </div>
         <div class="panel-body">
-          <p><strong>100</strong> Lorem</p>
-          <p><strong>50</strong> Ipsum</p>
-          <p><strong>25</strong> Dolor</p>
-          <p><strong>10</strong> Sit</p>
-          <p><strong>Endless</strong> Amet</p>
+          <p><strong>25min or 50min</strong> </p>
+          <p><strong>Private session</strong> </p>
+          <p><strong>NO SWIM COACH</strong> </p>
+          <p><strong>Bring your own towels</strong></p>
+		  
+          <p>Please see MBO or ask us directly about 2 dog swims</p>
+		  
         </div>
         <div class="panel-footer">
-          <h3>$49</h3>
-          <h4>per month</h4>
-          <button class="btn btn-lg">Sign Up</button>
+          <h3>$37 / $ xx</h3>
+          <h3>package price $ 33 / $ xx</h3>
         </div>
       </div>      
     </div>    
@@ -483,10 +450,12 @@
 </div>
 
 <!-- Container (Contact Section) -->
-<div id="contact" class="container-fluid">
+<div id="contact" class="container-fluid bg-grey">
   <h2 class="text-center">CONTACT</h2>
   <div class="row">
     <div class="col-sm-5">
+			<h4>If you are looking for a veterinary evaluation, orthostethic braces or water treadmill and physical exercise services, please contact A Well Adjusted Pet</h4>
+		
       <p>Contact us and we'll get back to you shortly.</p>
       <p><span class="glyphicon glyphicon-map-marker"></span> San Francisco, US</p>
       <p><span class="glyphicon glyphicon-phone"></span> +00 1515151515</p>
